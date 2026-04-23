@@ -11,7 +11,7 @@ An AI to play the Rock Paper Scissors game
 ## Set up instructions
 1. Clone the repo.
 ```sh
-$ git clone https://github.com/SouravJohar/rock-paper-scissors.git
+[$ git clone https://github.com/SouravJohar/rock-paper-scissors.git](https://github.com/Purv11D/rockpaperscissor)
 $ cd rock-paper-scissors
 ```
 
